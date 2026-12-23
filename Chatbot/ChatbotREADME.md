@@ -22,6 +22,8 @@ Analyze any specific math problem, diagram, code block, or image on a webpage wi
 * The chat window returns immediately with a live loading spinner while the cropped image processes in the background.
 * If you press **Enter** before the crop finishes, your message automatically queues and sends the moment the image attaches.
 
+<img src="blob:chrome-untrusted://media-app/adc92678-54ed-481c-bb45-6e03c30ad42a" alt="Screenshot 2026-12-23 8.09.45 PM.png"/><img width="1916" height="1179" alt="image" src="https://github.com/user-attachments/assets/7ca70f43-b93a-425d-a4b1-1f0b58179ac1" />
+
 ### 2. Automatic `lab()` / `oklch()` CSS Color Sanitization
 Modern websites styled with `lab()`, `lch()`, `oklab()`, `oklch()`, or `color-mix()` CSS color functions normally break browser screenshot libraries. Before capturing a DOM snapshot, v2.1 automatically converts those color functions into standard `rgba()` values inside a temporary hidden clone—keeping the live webpage completely untouched.
 
@@ -40,6 +42,9 @@ If your primary model hits a rate limit (`429`), server overload (`503`), tempor
 ## Settings Guide (`⚙️`)
 
 The **Settings** panel uses a pinned header (**Reset Defaults**) and pinned footer (**Cancel** / **Save**), with frequently used options at the top and advanced options pushed below.
+
+<img src="blob:chrome-untrusted://media-app/9495f73b-d415-4560-a210-3826a8586196" alt="chatbot settings 1.png"/><img width="537" height="773" alt="image" src="https://github.com/user-attachments/assets/cfc397be-664e-4f49-9826-d4fbb691fcc4" />
+<img src="blob:chrome-untrusted://media-app/3d5d275c-9a40-4bb3-a7c9-141982b2c158" alt="chatbot settings 2.png"/><img width="537" height="773" alt="image" src="https://github.com/user-attachments/assets/f83708d9-4615-4b54-a6b4-f818ba67b1ad" />
 
 ### Model Fallback Priority
 * **Reorder Models:** Drag any row using the **`⋮⋮`** handle, or click **`↑`** / **`↓`** to change priority order. The **`#1 Primary`** model always runs first.
