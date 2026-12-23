@@ -43,8 +43,10 @@ If your primary model hits a rate limit (`429`), server overload (`503`), tempor
 
 The **Settings** panel uses a pinned header (**Reset Defaults**) and pinned footer (**Cancel** / **Save**), with frequently used options at the top and advanced options pushed below.
 
-<img src="blob:chrome-untrusted://media-app/9495f73b-d415-4560-a210-3826a8586196" alt="chatbot settings 1.png"/><img width="537" height="773" alt="image" src="https://github.com/user-attachments/assets/cfc397be-664e-4f49-9826-d4fbb691fcc4" />
-<img src="blob:chrome-untrusted://media-app/3d5d275c-9a40-4bb3-a7c9-141982b2c158" alt="chatbot settings 2.png"/><img width="537" height="773" alt="image" src="https://github.com/user-attachments/assets/f83708d9-4615-4b54-a6b4-f818ba67b1ad" />
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/cfc397be-664e-4f49-9826-d4fbb691fcc4" width="48%" alt="Chatbot Settings 1" />
+  <img src="https://github.com/user-attachments/assets/f83708d9-4615-4b54-a6b4-f818ba67b1ad" width="48%" alt="Chatbot Settings 2" />
+</p>
 
 ### Model Fallback Priority
 * **Reorder Models:** Drag any row using the **`⋮⋮`** handle, or click **`↑`** / **`↓`** to change priority order. The **`#1 Primary`** model always runs first.
