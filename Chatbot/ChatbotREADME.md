@@ -22,7 +22,9 @@ Analyze any specific math problem, diagram, code block, or image on a webpage wi
 * The chat window returns immediately with a live loading spinner while the cropped image processes in the background.
 * If you press **Enter** before the crop finishes, your message automatically queues and sends the moment the image attaches.
 
-<img src="blob:chrome-untrusted://media-app/adc92678-54ed-481c-bb45-6e03c30ad42a" alt="Screenshot 2026-12-23 8.09.45 PM.png"/><img width="1916" height="1179" alt="image" src="https://github.com/user-attachments/assets/7ca70f43-b93a-425d-a4b1-1f0b58179ac1" />
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/7ca70f43-b93a-425d-a4b1-1f0b58179ac1" width="100%" alt="Main UI" />
+</p>
 
 ### 2. Automatic `lab()` / `oklch()` CSS Color Sanitization
 Modern websites styled with `lab()`, `lch()`, `oklab()`, `oklch()`, or `color-mix()` CSS color functions normally break browser screenshot libraries. Before capturing a DOM snapshot, v2.1 automatically converts those color functions into standard `rgba()` values inside a temporary hidden clone—keeping the live webpage completely untouched.
