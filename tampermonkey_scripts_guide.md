@@ -1,10 +1,10 @@
-# 🐒 Tampermonkey Userscripts
+# Tampermonkey Userscripts
 
 A collection of custom Tampermonkey scripts to enhance and automate your browsing experience. 
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 1. [How to Install Tampermonkey](#1-how-to-install-tampermonkey)
 2. [Required Permissions Setup (Crucial!)](#2-required-permissions-setup-crucial)
 3. [How to Define a File as a Tampermonkey Script](#3-how-to-define-a-file-as-a-tampermonkey-script)
